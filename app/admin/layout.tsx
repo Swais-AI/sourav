@@ -75,7 +75,7 @@ export default function AdminLayout({
                   <GraduationCap className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h1 className="text-white font-bold text-xl">SGS School</h1>
+                  <h1 className="text-white font-bold text-xl"> SSS  School</h1>
                   <p className="text-white/40 text-xs">Admin Portal</p>
                 </div>
               </motion.div>
@@ -149,13 +149,13 @@ export default function AdminLayout({
                   Welcome, {user?.name?.split(' ')[0] || 'Admin'}! 👋
                 </h2>
                 <p className="text-white/50 text-sm mt-1">
-                  Here's what's happening with SGS School today
+                  Here's what's happening with SSS School today
                 </p>
               </div>
               <div className="flex items-center gap-4">
                 <div className="text-right">
                   <p className="text-white text-sm font-medium">{user?.name}</p>
-                  <p className="text-white/40 text-xs capitalize">{user?.role} • SGS School</p>
+                  <p className="text-white/40 text-xs capitalize">{user?.role} • SSS School</p>
                 </div>
                 <div className="p-2 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-xl">
                   <GraduationCap className="w-5 h-5 text-white" />

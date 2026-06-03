@@ -52,7 +52,7 @@ export default function LoginPage() {
           <div className="inline-flex p-3 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-2xl mb-4">
             <GraduationCap className="w-12 h-12 text-white" />
           </div>
-          <h1 className="text-3xl font-bold text-white">SGS School</h1>
+          <h1 className="text-3xl font-bold text-white">SSS School</h1>
           <p className="text-white/60 mt-2">Admin Portal Login</p>
         </div>
 

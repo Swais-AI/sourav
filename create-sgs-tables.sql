@@ -101,7 +101,7 @@ CREATE TABLE IF NOT EXISTS notice_board (
 
 -- Insert default school record for SGS
 INSERT INTO school_master (school_name, city, state, contact_person, email_id, record_status)
-SELECT 'SGS School', 'Hyderabad', 'Telangana', 'Headmaster', 'sgs@sgschool.com', 'Active'
+SELECT 'SSS School', 'Hyderabad', 'Telangana', 'Headmaster', 'sgs@sgschool.com', 'Active'
 WHERE NOT EXISTS (SELECT 1 FROM school_master LIMIT 1);
 
 -- Insert sample classes
